@@ -1,0 +1,5 @@
+# Local IDE configuration
+.idea/
+
+# Local agent runtime state
+.omx/
